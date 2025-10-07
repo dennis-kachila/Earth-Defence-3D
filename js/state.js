@@ -1,0 +1,36 @@
+// Centralized mutable game state
+import { MAX_EARTH_HEALTH, MAX_PLAYER_HEALTH } from './constants.js';
+
+export const state = {
+  scene: null,
+  camera: null,
+  renderer: null,
+  fighter: null,
+  earth: null,
+  shield: null,
+  enemies: [],
+  lasers: [],
+  drones: [],
+  droneLasers: [],
+  alienLasers: [],
+  missiles: [],
+  thrustParticles: [],
+  earthHealth: MAX_EARTH_HEALTH,
+  playerHealth: MAX_PLAYER_HEALTH,
+  score: 0,
+  isGameOver: false,
+  lastFireTime: 0,
+  lastMissileTime: 0,
+  lastRailTime: 0,
+  targetLockStart: 0,
+  currentTarget: null,
+  missileAmmo: 0,
+  lastMissileReload: 0,
+  explosions: [],
+  railProjectiles: [],
+  missileExhaust: [],
+  keyboard: {},
+  mouseX: 0,
+  mouseY: 0,
+  mouseSensitivity: 0.002
+};
